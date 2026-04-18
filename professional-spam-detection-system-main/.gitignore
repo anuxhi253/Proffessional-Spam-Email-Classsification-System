@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# Django
+db.sqlite3
+media/
+static/
+local_settings.py
+.env
+
+# ML Artifacts (Large files - usually tracked via DVC but okay for small projects)
+# *.pkl
+# *.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

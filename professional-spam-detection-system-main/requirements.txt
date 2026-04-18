@@ -1,0 +1,9 @@
+django
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+xgboost
+nltk
+pickle5; python_version < "3.8"
