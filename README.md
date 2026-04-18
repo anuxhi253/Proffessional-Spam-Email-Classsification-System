@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SpamGuard Pro | Advanced AI Intel Dashboard
 
 SpamGuard Pro is a professional-grade, high-performance spam detection platform. It features an enterprise-ready architecture and is designed for **Zero-Configuration Portability**.
@@ -58,3 +59,6 @@ To run the project on any machine, simply follow these steps:
 - **NLP**: NLTK (Lemmatization, Stopwords)
 - **Backend**: Django, Django REST Framework (DRF)
 - **UI Architecture**: CSS3 Glassmorphism, Inter Fonts
+=======
+# Proffessional-Spam-Email-Classsification-System
+>>>>>>> 2505ea79c12628d68e66f8fb09887f6d31775d42
